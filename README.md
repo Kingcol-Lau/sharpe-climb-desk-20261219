@@ -1,10 +1,10 @@
 # Sharpe Climb Desk Entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-sharpe--climb-ff69b4)](https://mf-relay.pages.dev/bounty/desk-sharpe-climb-20261217)
-[![campaign](https://img.shields.io/badge/campaign-sharpe--climb-blue)](https://mf-relay.pages.dev/bounty/desk-sharpe-climb-20261217)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun](https://make.fun/badge/desk-sharpe-climb-20261217.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261217/Kingcol-Lau/sharpe-climb-desk-20261219/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261217/Kingcol-Lau/sharpe-climb-desk-20261219/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217)
 
-Entry for the make.fun Sharpe-ratio climb desk round: https://mf-relay.pages.dev/bounty/desk-sharpe-climb-20261217
+Entry for the make.fun Sharpe-ratio climb desk round: https://make.fun/bounty/desk-sharpe-climb-20261217
 
 # The Sharpe-ratio climb desk: a round's entry
 
